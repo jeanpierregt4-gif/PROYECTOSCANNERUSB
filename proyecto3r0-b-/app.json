@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "3ro B proyecto",
+    "slug": "3ro-B-proyecto",
+    "version": "1.0.0",
+    "scheme": "3ro-B-proyecto",
+    "orientation": "portrait",
+    "icon": "./assets/simonbloivar1.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#ffffff",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.erick.mytreintaapp"
+    },
+    "android": {
+      "package": "com.erick.mytreintaapp",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/simonbloivar1.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Permite que la app acceda a tus fotos para personalizar tu negocio y productos.",
+          "cameraPermission": "Permite que la app use la cámara para tomar fotos de tus productos."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Permite que la app use la cámara para escanear códigos de barras de tus productos."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "b4ff0c13-3c55-4c57-8009-f1eb4a52ebb9"
+      }
+    },
+    "owner": "samiel12"
+  }
+}
